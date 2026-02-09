@@ -32,7 +32,7 @@ public class playlist {
                 System.out.println(song + " removed from playlist.");
             }
             else if (choice == 3){
-                System.out.println(songs);
+                view.viewAllSongs(songs);
             }
             else if (choice == 4){
                 System.out.println("Goodbye!");
